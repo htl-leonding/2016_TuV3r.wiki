@@ -9,3 +9,14 @@
 
 4. Select your tournament specific properties (count of teams, points per win, points per draw, groupsize). Then click on "Next"
 ![](http://i.imgur.com/EsfMHhf.png)
+
+5. This is the overview of your tournament:
+![](http://i.imgur.com/zMVOgU1.png)
+
+You can start your tournament by clicking on "Starte Turnier"
+
+Click on "Mehr Infos" to get more informations.
+![](http://i.imgur.com/JlNBlsz.png)
+
+6. Now you're tournament is started. You are now able to type in results and jump to the next round.
+![](http://i.imgur.com/6hFYJAU.png)
